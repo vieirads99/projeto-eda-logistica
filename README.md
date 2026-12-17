@@ -116,6 +116,6 @@ Próximos passos: testes de significância, modelo de previsão de atraso, dashb
 
 ## Autor
 
-**[Seu Nome]** | [LinkedIn](https://www.linkedin.com/in/seu-perfil) | [GitHub](https://github.com/seu-usuario)
+**Julio Cesar Vieira** | [LinkedIn](https://www.linkedin.com/in/juliovieiraa/) | [GitHub](https://github.com/vieirads99)
 
 Projeto desenvolvido para praticar análise de dados com Python. Licença [MIT](LICENSE).
